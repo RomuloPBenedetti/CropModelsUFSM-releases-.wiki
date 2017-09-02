@@ -1,1 +1,1 @@
-[Simularroz Parametros](https://github.com/RomuloPBenedetti/CropModelsUFSM-releases-/wiki/Simularroz---Parametros)
+[[Simularroz Parametros | Simularroz---Parametros]]
