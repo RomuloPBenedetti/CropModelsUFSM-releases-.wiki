@@ -1,0 +1,38 @@
+<h2 align="center">Parâmetros</h2>
+
+O modelo SimulArroz pode ser executado via <code>command line</code> caso seja necessário, basta baixar o executável <code>CLI</code>(command line interface) do modelo SimulArroz compatível com o seu sistema operacional. Assim como a versão tradicional, a versão <code>CLI</code> vai ser disponibilizada na [[página de releases | https://github.com/RomuloPBenedetti/CropModelsUFSM-releases-/releases]]. 
+
+==== Parâmetros suportados pelo modelo SimulArroz ====
+
+-s --silent
+::::Roda o modelo em modo silencioso, Os parâmetros ainda serão pedidos em tempo de execução,porém nenhuma mensagem de texto advinda do ''<code>standard output</code>'' será apresentada no terminal. 
+
+
+-np, --no-parameter
+::::O modelo não irá pedir os parametros em tempo de execução, deve ser usado caso todos os parâmetros sejam passados via linha de comando e não em tempo de execução. 
+
+
+-cc, --cultivar-cycle <ins>&lt;tipo.subtipo></ins>
+
+
+-i <ins>&lt;filename></ins>
+
+
+-o  <ins>&lt;filename></ins>
+
+-doy  <ins>&lt;day-of-year></ins>   
+
+-iy  <ins>&lt;year></ins>   
+
+-fy <ins>&lt;year></ins>   
+
+-de  <ins>&lt;pl/m²></ins>  
+
+-co2  <ins>&lt;ppm></ins>   
+
+-d <ins>&lt;debugging-option></ins>
+
+-IO <ins>&lt;I/O-class></ins>
+
+-h
+
