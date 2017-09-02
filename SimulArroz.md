@@ -1,8 +1,9 @@
 <h3 align="center">Parâmetros</h3>
 
-O modelo SimulArroz pode ser executado via linha de comando ou shell utilizando-se a versão pura em fortran. Para executar o modelo utilizando parâmetros é preciso informar o argumento **-p** caso contrário o modelo irá executar tradicionalmente, pedindo os parâmetros em tempo de execução.
+O modelo SimulArroz pode ser executado via `command line` caso seja necessário, basta baixar o executável `CLI`(command line interface) do modelo SimulArroz compatível com o seu sistema operacional. Assim como a versão tradicional, a versão `CLI` vai ser disponibilizada na [[página de releases | https://github.com/RomuloPBenedetti/CropModelsUFSM-releases-/releases]]. 
 
 <h3 align="center">Parâmetros suportados pelo modelo SimulArroz</h3>
-_
-eee|
-_
+
+| comando | descrição |
+|  :---:  |   :--    |
+| **-s**  | Roda o modelo em modo silencioso, Os parâmetros ainda serão pedidos em tempo de execução, porém nenhuma mensagem de texto advinda do *`standard output`* será apresentada no terminal.|
