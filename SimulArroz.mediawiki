@@ -24,13 +24,13 @@ O modelo SimulArroz pode ser executado via <code>command line</code> caso seja n
 ::::Define o caminho do arquivo de saída principal, o caminho pode ser absoluto ou relativo ao ''<code>working directory</code>''. Caso este parâmetro não seja usado nem seja definida uma <code>I/O-class</code> diferente da '''default''', o caminho será <code>./files/%firstYear%-%lastYear%-%firstDay%.txt</code>.
 
 -doy  <ins>&lt;day-of-year></ins>   
-::::Todo.
+::::dia do ano em que deve ser realizada a semeadura realizada a semeadura.
 
 -iy  <ins>&lt;year></ins>   
-::::Todo.
+::::Ano inicial que define a primeira safra a ser simulada.
 
 -fy <ins>&lt;year></ins>   
-::::Todo.
+::::Ano final que define a última safra a ser simulada. Se este ano estiver além dos limites do arquivo meteorológico as simulações ocorrerão até o ultimo ano disponível no arquivo meteorológico.
 
 -de  <ins>&lt;pl/m²></ins>  
 ::::Todo.
