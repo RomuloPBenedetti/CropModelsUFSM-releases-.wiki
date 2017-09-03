@@ -42,9 +42,14 @@ O modelo SimulArroz pode ser executado via <code>command line</code> caso seja n
 ::::Todo.
 
 -IO <ins>&lt;I/O-class></ins>
-::::Permite definir um <code>I/O-classes</code> diferente de '''default'''.
-::::Os <code>I/O-classes</code> são padrões de entrada e saída. Cada <code>I/O-classes</code> define qual será o caminho e o padrão dos arquivos de entrada e saída.
-
+::::Permite definir um <code>I/O-class</code> diferente do padrão.
+::::Um <code>I/O-class</code> é um padrões de entrada e saída. Cada <code>I/O-classes</code> define qual será o caminho e o padrão dos arquivos de entrada e saída. Os <code>I/O-classes</code> atualmente são:
+<br />
+::::::'''default'''
+:::::: todo.
+<br />
+::::::'''CMUFSM'''
+:::::: todo.
 
 -h
 ::::Mostra este manual na linha de comando.
