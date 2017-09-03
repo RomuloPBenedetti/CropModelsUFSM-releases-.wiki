@@ -39,7 +39,13 @@ O modelo SimulArroz pode ser executado via <code>command line</code> caso seja n
 ::::CO2 de plantas que deve ser usada em todas as simulações realizadas durante a execução. Caso este parâmetro não seja usado o valor defauld será 400 partes por milhão.
 
 -d <ins>&lt;debugging-option></ins>
-::::Todo.
+::::Ativa uma das opções das seguintes opções de debug:
+<br />
+::::::'''info'''
+:::::: todo.
+<br />
+::::::'''detailed'''
+:::::: todo.
 
 -IO <ins>&lt;I/O-class></ins>
 ::::Permite definir um <code>I/O-class</code> diferente do padrão.
