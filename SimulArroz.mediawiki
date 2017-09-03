@@ -39,13 +39,14 @@ O modelo SimulArroz pode ser executado via <code>command line</code> caso seja n
 ::::CO2 de plantas que deve ser usada em todas as simulações realizadas durante a execução. Caso este parâmetro não seja usado o valor defauld será 400 partes por milhão.
 
 -d --debug-Level <ins>&lt;debug-level></ins>
-::::Ativa um dos levels de debugging:
+::::Ativa um dos níveis de debugging:
 <br />
 ::::::'''info'''
-:::::: todo.
-<br />
+:::::: NOME_DA_SUBROTINA > |i, day(i), year(i)| VL: V VL: V ...
+:::::: VL -> variável literal<br />V  -> valor da variável<br />
 ::::::'''detailed'''
-:::::: todo.
+:::::: NOME_DA_SUBROTINA N > |i, day(i), year(i)| (PCl) | código original literal<br />NOME_DA_SUBROTINA N > |i, day(i), year(i)| (PCl) | código atual literal<br />NOME_DA_SUBROTINA N > |i, day(i), year(i)| (PC) | código atual (valores)
+:::::: N  -> número da formula, dentro da subrotina, 1, 2, 3...<br />PC -> se formula estiver dentro de um if ou vários, colocar a regra em<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;parenteses, l indica literal literal
 
 -IO --IO-class <ins>&lt;I/O-class></ins>
 ::::Permite definir um <code>I/O-class</code> diferente do padrão.
