@@ -53,13 +53,28 @@ O modelo SimulArroz pode ser executado via <code>command line</code> caso seja n
 
 -IO --IO-class <ins>&lt;I/O-class></ins>
 ::::Permite definir um <code>I/O-class</code> diferente do padrão.
-::::Um <code>I/O-class</code> é um padrões de entrada e saída. Cada <code>I/O-classes</code> define qual será o caminho e o padrão dos arquivos de entrada e saída. Os <code>I/O-classes</code> atualmente são:
+::::Um <code>I/O-class</code> é um padrões de entrada e saída. Cada <code>I/O-classes</code> define qual será o caminho e o padrão dos arquivos de entrada e saída. Cada classe irá definir ao menos um arquivo de entrada (dados meteorológicos) e um arquivo de saída. Os <code>I/O-classes</code> atualmente são:
 <p />
-::::'''default''' : A <code>I/O-class</code> '''default''' é a classe padrão, caso nenhuma classe seja especificada e não seja mudado o arquivo principal de entrada ou o de saída, a entrada e saída serão definidos por esta classe. Esta classe não é um padrão de longo termo e pode variar com o tempo. 
-:::::: todo.
+:::: '''default''': 
+::::: A <code>I/O-class</code> '''default''' é a classe padrão, caso nenhuma classe seja especificada e não seja mudado o arquivo principal de entrada ou o de saída, a entrada e saída serão definidos por esta classe. Esta classe não é um padrão de longo termo e pode variar com o tempo.
 <p />
-::::'''CMUFSM''' : A <code>I/O-class</code> '''CMUFSM''' é uma classe definida para ser um padrão de longo termo, esta classe é usada para manter uma interface estável com a interface gráfica dos modelos.
-:::::: todo.
+:::::: '''Arquivo de entrada''' -> Arquivo de dados meteorológico que cada linha representa um dia do ano e cada dia do ano possui variáveis divididas por espaço como separador. É obrigatório que a primeira linha seja um cabeçalho, este arquivo não deve ter espaços no início e fim de linha, nem linhas em branco, tanto temperatura máxima e mínima podem ser intercalados. Segue a organização do arquivo: 
+<p />
+:::::::: ano&nbsp;&nbsp;&nbsp;dia-do-ano&nbsp;&nbsp;&nbsp;temperatura-1(°C)&nbsp;&nbsp;&nbsp;temperatura-2(°C)&nbsp;&nbsp;&nbsp;radiação-solar(MJ m<sup>-2</sup> dia<sup>-1</sup>)
+
+:::::: '''Arquivo de saída 1''' ->
+:::::::: DAY YEAR TMIN TMAX TMED SOLRAD DVS HS LAI GCROP WLVG WSTG WRTG DAS DAE
+:::::: '''Arquivo de saída 2''' ->
+<p />
+:::: '''CMUFSM''': 
+::::: A <code>I/O-class</code> '''CMUFSM''' é uma classe definida para ser um padrão de longo termo, esta classe é usada para manter uma interface estável com a interface gráfica dos modelos.
+<p />
+:::::: '''Arquivo de entrada''' -> Arquivo de dados meteorológico que cada linha representa um dia do ano e cada dia do ano possui variáveis divididas por espaço como separador. É obrigatório que a primeira linha seja um cabeçalho, este arquivo não deve ter espaços no início e fim de linha, nem linhas em branco, tanto temperatura máxima e mínima podem ser intercalados. Segue a organização do arquivo: 
+<p />
+:::::::: ano&nbsp;&nbsp;&nbsp;dia-do-ano&nbsp;&nbsp;&nbsp;temperatura-1(°C)&nbsp;&nbsp;&nbsp;temperatura-2(°C)&nbsp;&nbsp;&nbsp;radiação-solar(MJ m<sup>-2</sup> dia<sup>-1</sup>)
+
+:::::: '''Arquivo de saída 1''' ->
+
 :::: -i e -o sobreescrevem caracteristicas da <code>I/O-class</code> vigente.
 
 -h --help
