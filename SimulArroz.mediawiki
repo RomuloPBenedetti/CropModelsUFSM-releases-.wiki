@@ -14,8 +14,8 @@ O modelo SimulArroz pode ser executado via <code>command line</code> caso seja n
 
 -cc --cultivar-cycle <ins>&lt;tipo.subtipo></ins>
 ::::Defina qual será a cultivar utilizada durante a simulação, as opções disponíveis são:
-<br />
-::::::1.1 IRGA 421&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1 VERY EARLY  <br />1.2 IRGA 416&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2 EARLY <br />1.3 BRS QUERENCIA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.3 INTERMEDIATE <br />1.4 IRGA 417&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.4 LATE <br />1.5 IRGA 420 <br />1.6 BRIRGA 409 <br />1.7 BRS 7 TAIM <br />1.8 IRGA 424 <br />1.9 TIO TAKA <br />1.10 EPAGRI 109  <br />1.11 EEA 406  <br />1.12 INOV CL  <br />1.13 QM1010 CL  <br />1.14 PRIME CL  <br />1.15 IRGA 424 RI  <br />1.16 GURI INTA CL  <br />1.17 PUITÁ INTA CL <br /> 
+<p />
+::::1.1 IRGA421&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1 VERY EARLY  <br />1.2 IRGA 416&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2 EARLY <br />1.3 BRS QUERENCIA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.3 INTERMEDIATE <br />1.4 IRGA 417&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.4 LATE <br />1.5 IRGA 420 <br />1.6 BRIRGA 409 <br />1.7 BRS 7 TAIM <br />1.8 IRGA 424 <br />1.9 TIO TAKA <br />1.10 EPAGRI 109  <br />1.11 EEA 406  <br />1.12 INOV CL  <br />1.13 QM1010 CL  <br />1.14 PRIME CL  <br />1.15 IRGA 424 RI  <br />1.16 GURI INTA CL  <br />1.17 PUITÁ INTA CL <br /> 
 
 -i --input-file <ins>&lt;path></ins>
 ::::Define o caminho do arquivo de entrada de dados meteorológicos, o caminho pode ser absoluto ou relativo ao ''<code>working directory</code>''. Caso este parâmetro não seja usado nem seja definida uma <code>I/O-class</code> diferente da '''default''', o caminho será <code>./files/meteorologicFile.txt</code>.
@@ -40,23 +40,27 @@ O modelo SimulArroz pode ser executado via <code>command line</code> caso seja n
 
 -d --debug-Level <ins>&lt;debug-level></ins>
 ::::Ativa um dos níveis de debugging:
-<br />
-::::::'''info'''
+<p />
+::::'''info''' : Level 1, menos detalhado.
+<p />
 :::::: NOME_DA_SUBROTINA > |i, day(i), year(i)| VL: V VL: V ...
 :::::: VL -> variável literal<br />V  -> valor da variável<br />
-::::::'''detailed'''
+::::'''detailed''' : Level 2 mais detalhado.
+<p />
 :::::: NOME_DA_SUBROTINA N > |i, day(i), year(i)| (PCl) | código original literal<br />NOME_DA_SUBROTINA N > |i, day(i), year(i)| (PCl) | código atual literal<br />NOME_DA_SUBROTINA N > |i, day(i), year(i)| (PC) | código atual (valores)
 :::::: N  -> número da formula, dentro da subrotina, 1, 2, 3...<br />PC -> se formula estiver dentro de um if ou vários, colocar a regra em<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;parenteses, l indica literal literal
+:::: É aconselhavel usar ferramentas para filtragem como '''<code>grep</code>''' pois todos o níveis geram uma grande quantidade de informação durante a execução.
 
 -IO --IO-class <ins>&lt;I/O-class></ins>
 ::::Permite definir um <code>I/O-class</code> diferente do padrão.
 ::::Um <code>I/O-class</code> é um padrões de entrada e saída. Cada <code>I/O-classes</code> define qual será o caminho e o padrão dos arquivos de entrada e saída. Os <code>I/O-classes</code> atualmente são:
-<br />
-::::::'''default'''
+<p />
+::::'''default''' : A <code>I/O-class</code> '''default''' é a classe padrão, caso nenhuma classe seja especificada e não seja mudado o arquivo principal de entrada ou o de saída saída, a entrada e saída serão definidos por esta classe.
 :::::: todo.
-<br />
-::::::'''CMUFSM'''
+<p />
+::::'''CMUFSM'''
 :::::: todo.
+:::: A <code>I/O-class</code> não é imune a mudanças na entrada e saída via parâmetros (-i, -o).
 
 -h --help
 ::::Mostra este manual na linha de comando.
