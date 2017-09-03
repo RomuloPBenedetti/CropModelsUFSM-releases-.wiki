@@ -43,11 +43,11 @@ O modelo SimulArroz pode ser executado via <code>command line</code> caso seja n
 <p />
 ::::'''info''' : Level 1, menos detalhado.
 <p />
-:::::: NOME_DA_SUBROTINA > |i, day(i), year(i)| VL: V VL: V ...
+:::::: SUBROTINA > |i, day(i), year(i)| VL: V VL: V ...
 :::::: VL -> variável literal<br />V  -> valor da variável<br />
 ::::'''detailed''' : Level 2 mais detalhado.
 <p />
-:::::: NOME_DA_SUBROTINA N > |i, day(i), year(i)| (PCl) | código original literal<br />NOME_DA_SUBROTINA N > |i, day(i), year(i)| (PCl) | código atual literal<br />NOME_DA_SUBROTINA N > |i, day(i), year(i)| (PC) | código atual (valores)
+:::::: SUBROTINA N > |i, day(i), year(i)| (PCl) | código original literal<br />SUBROTINA N > |i, day(i), year(i)| (PCl) | código atual literal<br />SUBROTINA N > |i, day(i), year(i)| (PC) | código atual (valores)
 :::::: N  -> número da formula, dentro da subrotina, 1, 2, 3...<br />PC -> se formula estiver dentro de um if ou vários, colocar a regra em<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;parenteses, l indica literal literal
 :::: É aconselhavel usar ferramentas para filtragem como '''<code>grep</code>''' pois todos o níveis geram uma grande quantidade de informação durante a execução.
 
@@ -55,12 +55,12 @@ O modelo SimulArroz pode ser executado via <code>command line</code> caso seja n
 ::::Permite definir um <code>I/O-class</code> diferente do padrão.
 ::::Um <code>I/O-class</code> é um padrões de entrada e saída. Cada <code>I/O-classes</code> define qual será o caminho e o padrão dos arquivos de entrada e saída. Os <code>I/O-classes</code> atualmente são:
 <p />
-::::'''default''' : A <code>I/O-class</code> '''default''' é a classe padrão, caso nenhuma classe seja especificada e não seja mudado o arquivo principal de entrada ou o de saída saída, a entrada e saída serão definidos por esta classe.
+::::'''default''' : A <code>I/O-class</code> '''default''' é a classe padrão, caso nenhuma classe seja especificada e não seja mudado o arquivo principal de entrada ou o de saída, a entrada e saída serão definidos por esta classe. Esta classe não é um padrão de longo termo e pode variar com o tempo. 
 :::::: todo.
 <p />
-::::'''CMUFSM'''
+::::'''CMUFSM''' : A <code>I/O-class</code> '''CMUFSM''' é uma classe definida para ser um padrão de longo termo, esta classe é usada para manter uma interface estável com a interface gráfica dos modelos.
 :::::: todo.
-:::: A <code>I/O-class</code> não é imune a mudanças na entrada e saída via parâmetros (-i, -o).
+:::: -i e -o sobreescrevem caracteristicas da <code>I/O-class</code> vigente.
 
 -h --help
 ::::Mostra este manual na linha de comando.
