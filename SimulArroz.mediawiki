@@ -17,29 +17,29 @@ O modelo SimulArroz pode ser executado via <code>command line</code> caso seja n
 <br />
 ::::::1.1 IRGA 421&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1 VERY EARLY  <br />1.2 IRGA 416&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2 EARLY <br />1.3 BRS QUERENCIA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.3 INTERMEDIATE <br />1.4 IRGA 417&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.4 LATE <br />1.5 IRGA 420 <br />1.6 BRIRGA 409 <br />1.7 BRS 7 TAIM <br />1.8 IRGA 424 <br />1.9 TIO TAKA <br />1.10 EPAGRI 109  <br />1.11 EEA 406  <br />1.12 INOV CL  <br />1.13 QM1010 CL  <br />1.14 PRIME CL  <br />1.15 IRGA 424 RI  <br />1.16 GURI INTA CL  <br />1.17 PUITÁ INTA CL <br /> 
 
--i <ins>&lt;path></ins>
+-i --input-file <ins>&lt;path></ins>
 ::::Define o caminho do arquivo de entrada de dados meteorológicos, o caminho pode ser absoluto ou relativo ao ''<code>working directory</code>''. Caso este parâmetro não seja usado nem seja definida uma <code>I/O-class</code> diferente da '''default''', o caminho será <code>./files/meteorologicFile.txt</code>.
 
--o  <ins>&lt;filename></ins>
+-o --output-file <ins>&lt;filename></ins>
 ::::Define o caminho do arquivo de saída principal, o caminho pode ser absoluto ou relativo ao ''<code>working directory</code>''. Caso este parâmetro não seja usado nem seja definida uma <code>I/O-class</code> diferente da '''default''', o caminho será <code>./files/%firstYear%-%lastYear%-%firstDay%.txt</code>.
 
--doy  <ins>&lt;day-of-year></ins>   
+-doy --day-of-year <ins>&lt;day-of-year></ins>   
 ::::dia do ano em que deve ser realizada a semeadura realizada a semeadura.
 
--iy  <ins>&lt;year></ins>   
+-iy --initial-year <ins>&lt;year></ins>   
 ::::Ano inicial que define a primeira safra a ser simulada.
 
--fy <ins>&lt;year></ins>   
+-fy --final-year <ins>&lt;year></ins>   
 ::::Ano final que define a última safra a ser simulada. Se este ano estiver além dos limites do arquivo meteorológico as simulações ocorrerão até o ultimo ano disponível no arquivo meteorológico.
 
--de  <ins>&lt;pl/m²></ins>  
+-de --density <ins>&lt;pl/m²></ins>  
 ::::Densidade de plantas que deve ser usada em todas as simulações realizadas durante a execução. Caso este parâmetro não seja usado o valor default será 200 plantas por metro quadrado.
 
 -co2  <ins>&lt;ppm></ins>   
 ::::CO2 de plantas que deve ser usada em todas as simulações realizadas durante a execução. Caso este parâmetro não seja usado o valor defauld será 400 partes por milhão.
 
--d <ins>&lt;debugging-option></ins>
-::::Ativa uma das opções das seguintes opções de debug:
+-d --debug-Level <ins>&lt;debug-level></ins>
+::::Ativa um dos levels de debugging:
 <br />
 ::::::'''info'''
 :::::: todo.
@@ -47,7 +47,7 @@ O modelo SimulArroz pode ser executado via <code>command line</code> caso seja n
 ::::::'''detailed'''
 :::::: todo.
 
--IO <ins>&lt;I/O-class></ins>
+-IO --IO-class <ins>&lt;I/O-class></ins>
 ::::Permite definir um <code>I/O-class</code> diferente do padrão.
 ::::Um <code>I/O-class</code> é um padrões de entrada e saída. Cada <code>I/O-classes</code> define qual será o caminho e o padrão dos arquivos de entrada e saída. Os <code>I/O-classes</code> atualmente são:
 <br />
@@ -57,6 +57,6 @@ O modelo SimulArroz pode ser executado via <code>command line</code> caso seja n
 ::::::'''CMUFSM'''
 :::::: todo.
 
--h
+-h --help
 ::::Mostra este manual na linha de comando.
 
