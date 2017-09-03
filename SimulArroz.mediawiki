@@ -45,5 +45,5 @@ O modelo SimulArroz pode ser executado via <code>command line</code> caso seja n
 ::::Todo.
 
 -h
-::::Todo.
+::::Mostra este manual na linha de comando.
 
