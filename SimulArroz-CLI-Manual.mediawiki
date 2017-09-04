@@ -6,11 +6,11 @@ SYNOPSIS
 
 OPTIONS
 :: -s --silent
-::::Roda o modelo em modo silencioso, Os parâmetros ainda serão pedidos em tempo de execução,porém nenhuma mensagem de texto advinda do ''standard output'' será apresentada no terminal. 
+::::Roda o modelo em modo silencioso, as variáveis ainda serão pedidos em tempo de execução,porém nenhuma mensagem de texto advinda do ''standard output'' será apresentada no terminal. 
 
 
 ::-p --parameter
-::::O modelo não irá pedir os parametros em tempo de execução, deve ser usado caso todos os parâmetros sejam passados via linha de comando e não em tempo de execução. 
+::::O modelo não irá pedir variáveis em tempo de execução, deve ser usado caso todas as variáveis sejam passados via linha de comando. 
 
 
 ::-cc --cultivar-cycle &lt;tipo.subtipo>
