@@ -58,19 +58,23 @@ O modelo SimulArroz pode ser executado via <code>command line</code> caso seja n
 :::: '''default''': 
 ::::: A <code>I/O-class</code> '''default''' é a classe padrão, caso nenhuma classe seja especificada e não seja mudado o arquivo principal de entrada ou o de saída, a entrada e saída serão definidos por esta classe. Esta classe não é um padrão de longo termo e pode variar com o tempo.
 <p />
-:::::: '''Arquivo de entrada''' -> Arquivo de dados meteorológico, cada linha representa um dia do ano e cada dia do ano possui variáveis separadas por espaços em branco. É obrigatório que a primeira linha seja um cabeçalho, não deve haver espaços no início e fim de linha nem linhas em branco. O caminho deste arquivo é: <code>./files/meteorologicFile.txt</code>, as variáveis e sua ardem são: <code>year yearDay tempMin</code>(°C)<code> tempMax</code>(°C) <code>radSol</code>(MJ m<sup>-2</sup>dia<sup>-1</sup>).
+::::: '''Arquivo de entrada''':
+:::::: Arquivo de dados meteorológico, cada linha representa um dia do ano e cada dia do ano possui variáveis separadas por espaços em branco. É obrigatório que a primeira linha seja um cabeçalho, não deve haver espaços no início e fim de linha nem linhas em branco. O caminho deste arquivo é: <code>./files/meteorologicFile.txt</code>, as variáveis e sua ardem são: <code>year yearDay tempMin</code>(°C)<code> tempMax</code>(°C) <code>radSol</code>(MJ m<sup>-2</sup>dia<sup>-1</sup>).
 
-:::::: '''Arquivo de saída 1''' -> Arquivo contendo as simulações
-:::::: DAY YEAR TMIN TMAX TMED SOLRAD DVS HS LAI GCROP WLVG WSTG WRTG DAS DAE
-:::::: '''Arquivo de saída 2''' ->
+::::: '''Arquivo de saída 1''':
+:::::: Arquivo contendo as simulações DAY YEAR TMIN TMAX TMED SOLRAD DVS HS LAI GCROP WLVG WSTG WRTG DAS DAE
+::::: '''Arquivo de saída 2''':
+:::::: sss
 <p />
 :::: '''CMUFSM''': 
 ::::: A <code>I/O-class</code> '''CMUFSM''' é uma classe definida para ser um padrão de longo termo, esta classe é usada para manter uma interface estável com a interface gráfica dos modelos.
 <p />
-:::::: '''Arquivo de entrada''' -> Arquivo de dados meteorológico, cada linha representa um dia do ano e cada dia do ano possui variáveis separadas por espaços em branco. É obrigatório que a primeira linha seja um cabeçalho, não deve haver espaços no início e fim de linha nem linhas em branco. O caminho deste arquivo é: <code>./files/meteorologicFile.txt</code>, as variáveis e sua ardem são: <code>year yearDay tempMin</code>(°C)<code> tempMax</code>(°C) <code>radSol</code>(MJ m<sup>-2</sup>dia<sup>-1</sup>).
+::::: '''Arquivo de entrada''':
+:::::: Arquivo de dados meteorológico, cada linha representa um dia do ano e cada dia do ano possui variáveis separadas por espaços em branco. É obrigatório que a primeira linha seja um cabeçalho, não deve haver espaços no início e fim de linha nem linhas em branco. O caminho deste arquivo é: <code>./files/meteorologicFile.txt</code>, as variáveis e sua ardem são: <code>year yearDay tempMin</code>(°C)<code> tempMax</code>(°C) <code>radSol</code>(MJ m<sup>-2</sup>dia<sup>-1</sup>).
 <p />
 
-:::::: '''Arquivo de saída 1''' ->
+::::: '''Arquivo de saída 1''':
+::::::kkk
 
 :::: -i e -o sobreescrevem caracteristicas da <code>I/O-class</code> vigente.
 
