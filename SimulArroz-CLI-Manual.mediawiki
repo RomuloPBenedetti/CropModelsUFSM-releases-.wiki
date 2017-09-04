@@ -2,42 +2,36 @@ NAME
 :: SimulArroz-CLI - Interface de linha de comando do modelo Simularroz
 
 SYNOPSIS
-:: SimulArroz-CLI [-s|--silent] [-h|--help] [-i|--input-file&nbsp;&lt;path>] [-o|--output-file&nbsp;&lt;filename>]<br />[-p|--parameterized&nbsp;&nbsp;-cc|--cultivar-cycle&nbsp;&lt;tipo.subtipo>&nbsp;&nbsp;-doy|--day-of-year&nbsp;&lt;day-of-year>&nbsp;&nbsp;-iy|--initial-year&nbsp;&lt;year>&nbsp;&nbsp;-fy|--final-year&nbsp;&lt;year>&nbsp;&nbsp;-de|--density&nbsp;&lt;pl/m²>&nbsp;&nbsp;-co2&nbsp;&lt;ppm>]<br />[-d|--debug-Level&nbsp;&lt;debug-level>] [-IO|--IO-class&nbsp;&lt;I/O-class>]
+:: SimulArroz-CLI [-s|--silent] [-h|--help] [-i|--input-file&nbsp;&lt;path>] [-o|--output-file&nbsp;&lt;filename>] [-p|--parameterized&lt;start-type>&nbsp;&lt;gen-type>&nbsp;&lt;cultivar>&nbsp;&lt;day-of-year>&nbsp;&lt;first-year>&nbsp;&lt;last-year>&nbsp;&lt;density(pl/m²)>&nbsp;&lt;CO2(ppm)>] [-d|--debug-Level&nbsp;&lt;debug-level>] [-IO|--IO-class&nbsp;&lt;I/O-class>]
 
 OPTIONS
 :: -s --silent
 ::::Roda o modelo em modo silencioso, as variáveis ainda serão pedidos em tempo de execução,porém nenhuma mensagem de texto advinda do ''standard output'' será apresentada no terminal. 
 
-
-::-p --parameterized
-::::O modelo não irá pedir variáveis em tempo de execução, deve ser usado caso todas as variáveis sejam passados via linha de comando. 
-
-
-::-cc --cultivar-cycle &lt;tipo.subtipo>
-::::Defina qual será a cultivar utilizada durante a simulação, as opções disponíveis são:
-<p />
-:::::1.1 IRGA421&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1 VERY EARLY  <br />1.2 IRGA 416&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2 EARLY <br />1.3 BRS QUERENCIA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.3 INTERMEDIATE <br />1.4 IRGA 417&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.4 LATE <br />1.5 IRGA 420 <br />1.6 BRIRGA 409 <br />1.7 BRS 7 TAIM <br />1.8 IRGA 424 <br />1.9 TIO TAKA <br />1.10 EPAGRI 109  <br />1.11 EEA 406  <br />1.12 INOV CL  <br />1.13 QM1010 CL  <br />1.14 PRIME CL  <br />1.15 IRGA 424 RI  <br />1.16 GURI INTA CL  <br />1.17 PUITÁ INTA CL <br /> 
+::-p --parameterized &lt;start-type> &lt;gen-type> &lt;cultivar> &lt;day-of-year> &lt;first-year> &lt;last-year> &lt;density(pl/m²)> &lt;CO2(ppm)>
+::::O modelo não irá pedir variáveis em tempo de execução, todas as variáveis devem ser passadas via linha de comando.
+::::::start-type :
+:::::::: 1 plantio<br />2 emergência
+::::::gen-type : 
+:::::::: 1 cultivar<br />2 ciclo
+::::::cultivar :
+::::::::cultivares&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ciclos<br /><br />1 IRGA421&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1 VERY EARLY  <br />2 IRGA 416&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2 EARLY <br />3 BRS QUERENCIA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3 INTERMEDIATE <br />4 IRGA 417&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4 LATE <br />5 IRGA 420 <br />6 BRIRGA 409 <br />7 BRS 7 TAIM <br />8 IRGA 424 <br />9 TIO TAKA <br />10 EPAGRI 109  <br />11 EEA 406  <br />12 INOV CL  <br />13 QM1010 CL  <br />14 PRIME CL  <br />15 IRGA 424 RI  <br />16 GURI INTA CL  <br />17 PUITÁ INTA CL <br /> 
+::::::day-of-year
+:::::::: dia do ano
+::::::first-year
+:::::::: Ano da primeira simulação.
+::::::last-year
+:::::::: Ano da ultima simulação.
+::::::density(pl/m²)
+:::::::: Densidade de plantas (valor recomendado 200).
+::::::CO2(ppm)
+:::::::: Partes por milhão de CO2 (valor recomendado 400).
 
 ::-i --input-file &lt;path>
 ::::Define o caminho do arquivo de entrada de dados meteorológicos, o caminho pode ser absoluto ou relativo ao ''working directory''. Caso este parâmetro não seja usado nem seja definida uma ''I/O-class'' diferente da <ins>default</ins>, o caminho será <ins>./files/meteorologicFile.txt</ins>.
 
 ::-o --output-file &lt;filename>
 ::::Define o caminho do arquivo de saída principal, o caminho pode ser absoluto ou relativo ao ''working directory''. Caso este parâmetro não seja usado, a ''I/O-class'' vigente definirá o caminho do arquivo de saída principal.
-
-::-doy --day-of-year &lt;day-of-year> 
-::::dia do ano em que deve ser realizada a semeadura realizada a semeadura.
-
-::-iy --initial-year &lt;year>
-::::Ano inicial que define a primeira safra a ser simulada.
-
-::-fy --final-year &lt;year>
-::::Ano final que define a última safra a ser simulada. Se este ano estiver além dos limites do arquivo meteorológico as simulações ocorrerão até o ultimo ano disponível no arquivo meteorológico.
-
-::-de --density &lt;pl/m²>
-::::Densidade de plantas que deve ser usada em todas as simulações realizadas durante a execução. Caso este parâmetro não seja usado o valor default será 200 plantas por metro quadrado.
-
-::-co2 &lt;ppm>
-::::CO2 de plantas que deve ser usada em todas as simulações realizadas durante a execução. Caso este parâmetro não seja usado o valor defauld será 400 partes por milhão.
 
 ::-d --debug-Level &lt;debug-level>
 ::::Ativa um dos níveis de debugging:
@@ -53,7 +47,7 @@ OPTIONS
 :::: É aconselhavel usar ferramentas para filtragem como <code>grep</code> pois todos o níveis geram uma grande quantidade de informação durante a execução.
 
 ::-IO --IO-class &lt;I/O-class>
-::::Permite definir um ''I/O-class'' diferente do padrão.
+::::Permite definir um ''I/O-class'' diferente do padrão. -i e -o sobreescrevem caracteristicas da ''I/O-class'' vigente.
 ::::Um ''I/O-class'' é um padrões de entrada e saída. Cada ''I/O-classes'' define qual será o caminho e o padrão dos arquivos de entrada e saída. Cada classe irá definir ao menos um arquivo de entrada (dados meteorológicos) e um arquivo de saída. Os ''I/O-classes'' atualmente são:
 <p />
 ::::: <ins>default</ins> : 
@@ -79,8 +73,5 @@ OPTIONS
 ::::::: Arquivo contendo os dados diários de simulação, cada linha representa um dia de simulação. Pode conter mais de uma safra. 
 :::::::O caminho deste arquivo é <ins>./files/%firstYear%result.txt</ins>, as variáveis e a ordem são: <ins>DAY YEAR TMIN TMAX TMED SOLRAD DVS HS LAI GCROP WLVG WSTG WRTG WGTG RENDkghaMS RENDkgha13 RENDscha sterilSpik</ins>
 
-:::: -i e -o sobreescrevem caracteristicas da ''I/O-class'' vigente.
-
 ::-h --help
 ::::Mostra este manual na linha de comando.
-
