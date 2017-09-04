@@ -9,7 +9,7 @@ OPTIONS
 ::::Roda o modelo em modo silencioso, as variáveis ainda serão pedidos em tempo de execução,porém nenhuma mensagem de texto advinda do ''standard output'' será apresentada no terminal. 
 
 ::-p --parameterized &lt;start-type> &lt;gen-type> &lt;cultivar> &lt;day-of-year> &lt;first-year> &lt;last-year> &lt;density(pl/m²)> &lt;CO2(ppm)>
-::::O modelo não irá pedir variáveis em tempo de execução, deve ser usado caso todas as variáveis sejam passados via linha de comando.
+::::O modelo não irá pedir variáveis em tempo de execução, todas as variáveis devem ser passadas via linha de comando.
 ::::::start-type caso seja true
 ::::::gen-type : 
 :::::::: 1 cultivar
