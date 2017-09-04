@@ -2,14 +2,14 @@ NAME
 :: SimulArroz-CLI - Interface de linha de comando do modelo Simularroz
 
 SYNOPSIS
-:: SimulArroz-CLI [-s|--silent] [-np|--no-parameter] [-h|--help] [-cc|--cultivar-cycle&nbsp;&lt;tipo.subtipo>] [-i|--input-file&nbsp;&lt;path>] [-o|--output-file&nbsp;&lt;filename>] [-doy|--day-of-year&nbsp;&lt;day-of-year>] [-iy|--initial-year&nbsp;&lt;year>] [-fy|--final-year&nbsp;&lt;year>] [-de|--density&nbsp;&lt;pl/m²>] [-co2&nbsp;&lt;ppm>] [-d|--debug-Level&nbsp;&lt;debug-level>] [-IO|--IO-class&nbsp;&lt;I/O-class>]
+:: SimulArroz-CLI [-s|--silent] [-h|--help] [-i|--input-file&nbsp;&lt;path>] [-o|--output-file&nbsp;&lt;filename>]<br />[-p|--parameterized&nbsp;&nbsp;-cc|--cultivar-cycle&nbsp;&lt;tipo.subtipo>&nbsp;&nbsp;-doy|--day-of-year&nbsp;&lt;day-of-year>&nbsp;&nbsp;-iy|--initial-year&nbsp;&lt;year>&nbsp;&nbsp;-fy|--final-year&nbsp;&lt;year>&nbsp;&nbsp;-de|--density&nbsp;&lt;pl/m²>&nbsp;&nbsp;-co2&nbsp;&lt;ppm>]<br />[-d|--debug-Level&nbsp;&lt;debug-level>] [-IO|--IO-class&nbsp;&lt;I/O-class>]
 
 OPTIONS
 :: -s --silent
 ::::Roda o modelo em modo silencioso, Os parâmetros ainda serão pedidos em tempo de execução,porém nenhuma mensagem de texto advinda do ''standard output'' será apresentada no terminal. 
 
 
-::-np --no-parameter
+::-p --parameter
 ::::O modelo não irá pedir os parametros em tempo de execução, deve ser usado caso todos os parâmetros sejam passados via linha de comando e não em tempo de execução. 
 
 
