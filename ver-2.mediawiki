@@ -31,7 +31,7 @@ OPTIONS
 :::: É aconselhavel usar ferramentas para filtragem como <code>grep</code> pois todos o níveis geram uma grande quantidade de informação durante a execução.
 
 ::-IO --IO-class &lt;I/O-class>
-::::Permite definir um ''I/O-class'' diferente do padrão.
+::::Permite definir um ''I/O-class'' diferente do padrão. -i e -o sobreescrevem caracteristicas da ''I/O-class'' vigente.
 ::::Um ''I/O-class'' é um padrões de entrada e saída. Cada ''I/O-classes'' define qual será o caminho e o padrão dos arquivos de entrada e saída. Cada classe irá definir ao menos um arquivo de entrada (dados meteorológicos) e um arquivo de saída. Os ''I/O-classes'' atualmente são:
 <p />
 ::::: <ins>default</ins> : 
@@ -56,8 +56,6 @@ OPTIONS
 ::::::<ins>Arquivo de saída 1</ins>:
 ::::::: Arquivo contendo os dados diários de simulação, cada linha representa um dia de simulação. Pode conter mais de uma safra. 
 :::::::O caminho deste arquivo é <ins>./files/%firstYear%result.txt</ins>, as variáveis e a ordem são: <ins>DAY YEAR TMIN TMAX TMED SOLRAD DVS HS LAI GCROP WLVG WSTG WRTG WGTG RENDkghaMS RENDkgha13 RENDscha sterilSpik</ins>
-
-:::: -i e -o sobreescrevem caracteristicas da ''I/O-class'' vigente.
 
 ::-h --help
 ::::Mostra este manual na linha de comando.
