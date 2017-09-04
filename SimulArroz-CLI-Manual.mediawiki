@@ -66,6 +66,7 @@ OPTIONS
 :::::::O camonhp deste arquivo é <ins>./files/%firstYear%-%lastYear%-%firstDay%.txt</ins>, as variáveis e a ordem são: <ins>DAY YEAR TMIN TMAX TMED SOLRAD DVS HS LAI GCROP WLVG WSTG WRTG DAS DAE</ins>
 :::::: <ins>Arquivo de saída 2</ins>: 
 ::::::: Arquivo contendo os dados relevantes de produtividade de cada ano simulado, cada linha representa uma safra simulada.
+::::::: O caminho deste arquivo é: <ins>./files/%firstYear%-%lastYear%-%firstDay%-Prod.txt</ins>, as variáveis e sua ardem são: <ins>RENDkghaMS RENDkgha13 RENDscha sterilSpik</ins>.
 <p />
 ::::: <ins>CMUFSM</ins>: 
 :::::: A ''I/O-class'' <ins>CMUFSM</ins> é uma classe definida para ser um padrão de longo termo, esta classe é usada para manter uma interface estável com a interface gráfica dos modelos.
@@ -73,11 +74,9 @@ OPTIONS
 :::::: <ins>Arquivo de entrada</ins>:
 ::::::: Arquivo de dados meteorológico, cada linha representa um dia do ano e cada dia do ano possui variáveis separadas por espaços em branco. É obrigatório que a primeira linha seja um cabeçalho, não deve haver espaços no início e fim de linha nem linhas em branco. 
 ::::::: O caminho deste arquivo é: <ins>./files/meteorologicFile.txt</ins>, as variáveis e sua ardem são: <ins>year yearDay tempMin(°C) tempMax(°C) radSol(MJ m<sup>-2</sup>dia<sup>-1</sup>)</ins>.
-<p />
-
 ::::::<ins>Arquivo de saída 1</ins>:
 ::::::: Arquivo contendo os dados diários de simulação, cada linha representa um dia de simulação. Pode conter mais de uma safra. 
-:::::::O camonhp deste arquivo é <ins>./files/%firstYear%result.txt</ins>, as variáveis e a ordem são: <ins>DAY YEAR TMIN TMAX TMED SOLRAD DVS HS LAI GCROP WLVG WSTG WRTG WGTG RENDkghaMS RENDkgha13 RENDscha sterilSpik'</ins>
+:::::::O caminho deste arquivo é <ins>./files/%firstYear%result.txt</ins>, as variáveis e a ordem são: <ins>DAY YEAR TMIN TMAX TMED SOLRAD DVS HS LAI GCROP WLVG WSTG WRTG WGTG RENDkghaMS RENDkgha13 RENDscha sterilSpik</ins>
 
 :::: -i e -o sobreescrevem caracteristicas da ''I/O-class'' vigente.
 
