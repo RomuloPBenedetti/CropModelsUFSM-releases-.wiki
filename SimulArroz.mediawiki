@@ -63,7 +63,7 @@ O modelo SimulArroz pode ser executado via <code>command line</code> caso seja n
 :::::::: ano&nbsp;&nbsp;&nbsp;dia-do-ano&nbsp;&nbsp;&nbsp;temperatura-1(°C)&nbsp;&nbsp;&nbsp;temperatura-2(°C)&nbsp;&nbsp;&nbsp;radiação-solar(MJ m<sup>-2</sup> dia<sup>-1</sup>)
 
 :::::: '''Arquivo de saída 1''' ->
-:::::::: DAY YEAR TMIN TMAX TMED SOLRAD DVS HS LAI GCROP WLVG WSTG WRTG DAS DAE
+ DAY YEAR TMIN TMAX TMED SOLRAD DVS HS LAI GCROP WLVG WSTG WRTG DAS DAE
 :::::: '''Arquivo de saída 2''' ->
 <p />
 :::: '''CMUFSM''': 
