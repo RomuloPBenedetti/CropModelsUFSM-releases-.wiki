@@ -18,10 +18,10 @@ OPTIONS
 :::::1.1 IRGA421&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1 VERY EARLY  <br />1.2 IRGA 416&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2 EARLY <br />1.3 BRS QUERENCIA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.3 INTERMEDIATE <br />1.4 IRGA 417&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.4 LATE <br />1.5 IRGA 420 <br />1.6 BRIRGA 409 <br />1.7 BRS 7 TAIM <br />1.8 IRGA 424 <br />1.9 TIO TAKA <br />1.10 EPAGRI 109  <br />1.11 EEA 406  <br />1.12 INOV CL  <br />1.13 QM1010 CL  <br />1.14 PRIME CL  <br />1.15 IRGA 424 RI  <br />1.16 GURI INTA CL  <br />1.17 PUITÁ INTA CL <br /> 
 
 ::-i --input-file <ins>&lt;path></ins>
-::::Define o caminho do arquivo de entrada de dados meteorológicos, o caminho pode ser absoluto ou relativo ao ''<code>working directory</code>''. Caso este parâmetro não seja usado nem seja definida uma <code>I/O-class</code> diferente da '''default''', o caminho será <code>./files/meteorologicFile.txt</code>.
+::::Define o caminho do arquivo de entrada de dados meteorológicos, o caminho pode ser absoluto ou relativo ao ''<code>working directory</code>''. Caso este parâmetro não seja usado nem seja definida uma <code>I/O-class</code> diferente da <ins>default</ins>, o caminho será <code>./files/meteorologicFile.txt</code>.
 
 ::-o --output-file <ins>&lt;filename></ins>
-::::Define o caminho do arquivo de saída principal, o caminho pode ser absoluto ou relativo ao ''<code>working directory</code>''. Caso este parâmetro não seja usado nem seja definida uma <code>I/O-class</code> diferente da '''default''', o caminho será <code>./files/%firstYear%-%lastYear%-%firstDay%.txt</code>.
+::::Define o caminho do arquivo de saída principal, o caminho pode ser absoluto ou relativo ao ''<code>working directory</code>''. Caso este parâmetro não seja usado nem seja definida uma <code>I/O-class</code> diferente da <ins>default</ins>, o caminho será <code>./files/%firstYear%-%lastYear%-%firstDay%.txt</code>.
 
 ::-doy --day-of-year <ins>&lt;day-of-year></ins>   
 ::::dia do ano em que deve ser realizada a semeadura realizada a semeadura.
@@ -41,22 +41,22 @@ OPTIONS
 ::-d --debug-Level <ins>&lt;debug-level></ins>
 ::::Ativa um dos níveis de debugging:
 <p />
-:::::'''info''' : Level 1, menos detalhado.
+:::::<ins>info</ins> : Level 1, menos detalhado.
 <p />
 ::::::: SUBROTINA > |i, day(i), year(i)| VL: V VL: V ...
 ::::::: VL -> variável literal<br />V  -> valor da variável<br />
-:::::'''detailed''' : Level 2 mais detalhado.
+:::::<ins>detailed</ins> : Level 2 mais detalhado.
 <p />
 ::::::: SUBROTINA N > |i, day(i), year(i)| (PCl) | código original literal<br />SUBROTINA N > |i, day(i), year(i)| (PCl) | código atual literal<br />SUBROTINA N > |i, day(i), year(i)| (PC) | código atual (valores)
 ::::::: N  -> número da formula, dentro da subrotina, 1, 2, 3...<br />PC -> se formula estiver dentro de um if ou vários, colocar a regra em<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;parenteses, l indica literal literal
-:::: É aconselhavel usar ferramentas para filtragem como '''<code>grep</code>''' pois todos o níveis geram uma grande quantidade de informação durante a execução.
+:::: É aconselhavel usar ferramentas para filtragem como <code>grep</code> pois todos o níveis geram uma grande quantidade de informação durante a execução.
 
 ::-IO --IO-class <ins>&lt;I/O-class></ins>
 ::::Permite definir um <code>I/O-class</code> diferente do padrão.
 ::::Um <code>I/O-class</code> é um padrões de entrada e saída. Cada <code>I/O-classes</code> define qual será o caminho e o padrão dos arquivos de entrada e saída. Cada classe irá definir ao menos um arquivo de entrada (dados meteorológicos) e um arquivo de saída. Os <code>I/O-classes</code> atualmente são:
 <p />
-::::: '''default''': 
-:::::: A <code>I/O-class</code> '''default''' é a classe padrão, caso nenhuma classe seja especificada e não seja mudado o arquivo principal de entrada ou o de saída, a entrada e saída serão definidos por esta classe. Esta classe não é um padrão de longo termo e pode variar com o tempo.
+::::: <ins>default</ins>: 
+:::::: A <code>I/O-class</code> <ins>default</ins> é a classe padrão, caso nenhuma classe seja especificada e não seja mudado o arquivo principal de entrada ou o de saída, a entrada e saída serão definidos por esta classe. Esta classe não é um padrão de longo termo e pode variar com o tempo.
 <p />
 :::::: <ins>Arquivo de entrada</ins>:
 ::::::: Arquivo de dados meteorológico, cada linha representa um dia do ano e cada dia do ano possui variáveis separadas por espaços em branco. É obrigatório que a primeira linha seja um cabeçalho, não deve haver espaços no início e fim de linha nem linhas em branco. O caminho deste arquivo é: <code>./files/meteorologicFile.txt</code>, as variáveis e sua ardem são: <code>year yearDay tempMin</code>(°C)<code> tempMax</code>(°C) <code>radSol</code>(MJ m<sup>-2</sup>dia<sup>-1</sup>).
@@ -66,8 +66,8 @@ OPTIONS
 :::::: <ins>Arquivo de saída 2</ins>:
 ::::::: sss
 <p />
-::::: '''CMUFSM''': 
-:::::: A <code>I/O-class</code> '''CMUFSM''' é uma classe definida para ser um padrão de longo termo, esta classe é usada para manter uma interface estável com a interface gráfica dos modelos.
+::::: <ins>CMUFSM</ins>: 
+:::::: A <code>I/O-class</code> <ins>CMUFSM</ins> é uma classe definida para ser um padrão de longo termo, esta classe é usada para manter uma interface estável com a interface gráfica dos modelos.
 <p />
 :::::: <ins>Arquivo de entrada</ins>:
 ::::::: Arquivo de dados meteorológico, cada linha representa um dia do ano e cada dia do ano possui variáveis separadas por espaços em branco. É obrigatório que a primeira linha seja um cabeçalho, não deve haver espaços no início e fim de linha nem linhas em branco. O caminho deste arquivo é: <code>./files/meteorologicFile.txt</code>, as variáveis e sua ardem são: <code>year yearDay tempMin</code>(°C)<code> tempMax</code>(°C) <code>radSol</code>(MJ m<sup>-2</sup>dia<sup>-1</sup>).
