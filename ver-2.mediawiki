@@ -2,13 +2,13 @@ NAME
 :: SimulArroz-CLI - Interface de linha de comando do modelo Simularroz
 
 SYNOPSIS
-:: SimulArroz-CLI [-s|--silent] [-h|--help] [-i|--input-file&nbsp;&lt;path>] [-o|--output-file&nbsp;&lt;filename>]<br />[-p|--parameters&nbsp;&nbsp;-cc|--cultivar-cycle&nbsp;&lt;tipo.subtipo>&nbsp;&nbsp;-doy|--day-of-year&nbsp;&lt;day-of-year>&nbsp;&nbsp;-iy|--initial-year&nbsp;&lt;year>&nbsp;&nbsp;-fy|--final-year&nbsp;&lt;year>&nbsp;&nbsp;-de|--density&nbsp;&lt;pl/m²>&nbsp;&nbsp;-co2&nbsp;&lt;ppm>]<br />[-d|--debug-Level&nbsp;&lt;debug-level>] [-IO|--IO-class&nbsp;&lt;I/O-class>]
+:: SimulArroz-CLI [-h|--help] [-i|--input-file&nbsp;&lt;path>] [-o|--output-file&nbsp;&lt;filename>] [-p|--parameterized&lt;start-type>&nbsp;&lt;gen-type>&nbsp;&lt;cultivar>&nbsp;&lt;day-of-year>&nbsp;&lt;first-year>&nbsp;&lt;last-year>&nbsp;&lt;density(pl/m²)>&nbsp;&lt;CO2(ppm)>] [-s|--silent|-d|--debug-Level&nbsp;&lt;debug-level>] [-IO|--IO-class&nbsp;&lt;I/O-class>]
 
 OPTIONS
 :: -s --silent
 ::::Roda o modelo em modo silencioso, as variáveis ainda serão pedidos em tempo de execução,porém nenhuma mensagem de texto advinda do ''standard output'' será apresentada no terminal. 
 
-::-p --parameter &lt;start-type> &lt;gen-type> &lt;cultivar> &lt;day-of-year> &lt;first-year> &lt;last-year> &lt;density(pl/m²)> &lt;CO2(ppm)>
+::-p --parameterized &lt;start-type> &lt;gen-type> &lt;cultivar> &lt;day-of-year> &lt;first-year> &lt;last-year> &lt;density(pl/m²)> &lt;CO2(ppm)>
 ::::O modelo não irá pedir variáveis em tempo de execução, deve ser usado caso todas as variáveis sejam passados via linha de comando. 
 
 ::-i --input-file &lt;path>
