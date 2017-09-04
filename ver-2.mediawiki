@@ -11,11 +11,9 @@ OPTIONS
 ::-p --parameterized &lt;start-type> &lt;gen-type> &lt;cultivar> &lt;day-of-year> &lt;first-year> &lt;last-year> &lt;density(pl/m²)> &lt;CO2(ppm)>
 ::::O modelo não irá pedir variáveis em tempo de execução, todas as variáveis devem ser passadas via linha de comando.
 ::::::start-type :
-:::::::: 1 plantio
-:::::::: 2 emergência
+:::::::: 1 plantio<br />2 emergência
 ::::::gen-type : 
-:::::::: 1 cultivar
-:::::::: 2 ciclo
+:::::::: 1 cultivar<br />2 ciclo
 ::::::cultivar :
 ::::::::cultivares&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ciclos<br /><br />1 IRGA421&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1 VERY EARLY  <br />2 IRGA 416&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2 EARLY <br />3 BRS QUERENCIA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3 INTERMEDIATE <br />4 IRGA 417&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4 LATE <br />5 IRGA 420 <br />6 BRIRGA 409 <br />7 BRS 7 TAIM <br />8 IRGA 424 <br />9 TIO TAKA <br />10 EPAGRI 109  <br />11 EEA 406  <br />12 INOV CL  <br />13 QM1010 CL  <br />14 PRIME CL  <br />15 IRGA 424 RI  <br />16 GURI INTA CL  <br />17 PUITÁ INTA CL <br /> 
 ::::::day-of-year
