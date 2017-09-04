@@ -21,7 +21,7 @@ OPTIONS
 ::::Define o caminho do arquivo de entrada de dados meteorológicos, o caminho pode ser absoluto ou relativo ao ''working directory''. Caso este parâmetro não seja usado nem seja definida uma ''I/O-class'' diferente da <ins>default</ins>, o caminho será <ins>./files/meteorologicFile.txt</ins>.
 
 ::-o --output-file <ins>&lt;filename></ins>
-::::Define o caminho do arquivo de saída principal, o caminho pode ser absoluto ou relativo ao ''working directory''. Caso este parâmetro não seja usado nem seja definida uma ''I/O-class'' diferente da <ins>default</ins>, o caminho será <ins>./files/%firstYear%-%lastYear%-%firstDay%.txt</ins>.
+::::Define o caminho do arquivo de saída principal, o caminho pode ser absoluto ou relativo ao ''working directory''. Caso este parâmetro não seja usado, a ''I/O-class'' vigente definirá o caminho do arquivo de saída principal.
 
 ::-doy --day-of-year <ins>&lt;day-of-year></ins>   
 ::::dia do ano em que deve ser realizada a semeadura realizada a semeadura.
@@ -59,10 +59,11 @@ OPTIONS
 :::::: A ''I/O-class'' <ins>default</ins> é a classe padrão, caso nenhuma classe seja especificada e não seja mudado o arquivo principal de entrada ou o de saída, a entrada e saída serão definidos por esta classe. Esta classe não é um padrão de longo termo e pode variar com o tempo.
 <p />
 :::::: <ins>Arquivo de entrada</ins>:
-::::::: Arquivo de dados meteorológico, cada linha representa um dia do ano e cada dia do ano possui variáveis separadas por espaços em branco. É obrigatório que a primeira linha seja um cabeçalho, não deve haver espaços no início e fim de linha nem linhas em branco. O caminho deste arquivo é: <ins>./files/meteorologicFile.txt</ins>, as variáveis e sua ardem são: <ins>year yearDay tempMin(°C) tempMax(°C) radSol(MJ m<sup>-2</sup>dia<sup>-1</sup>)</ins>.
-
+::::::: Arquivo de dados meteorológico, cada linha representa um dia do ano e cada dia do ano possui variáveis separadas por espaços em branco. É obrigatório que a primeira linha seja um cabeçalho, não deve haver espaços no início e fim de linha nem linhas em branco. 
+::::::: O caminho deste arquivo é: <ins>./files/meteorologicFile.txt</ins>, as variáveis e sua ardem são: <ins>year yearDay tempMin(°C) tempMax(°C) radSol(MJ m<sup>-2</sup>dia<sup>-1</sup>)</ins>.
 :::::: <ins>Arquivo de saída 1</ins>:
-::::::: Arquivo contendo os dados diários de simulação, cada linha representa um dia de simulação. Pode conter mais de uma safra, as variáveis e a ordem são: <ins>DAY YEAR TMIN TMAX TMED SOLRAD DVS HS LAI GCROP WLVG WSTG WRTG DAS DAE</ins>
+::::::: Arquivo contendo os dados diários de simulação, cada linha representa um dia de simulação. Pode conter mais de uma safra. 
+:::::::O camonhp deste arquivo é <ins>./files/%firstYear%-%lastYear%-%firstDay%.txt</ins>, as variáveis e a ordem são: <ins>DAY YEAR TMIN TMAX TMED SOLRAD DVS HS LAI GCROP WLVG WSTG WRTG DAS DAE</ins>
 :::::: <ins>Arquivo de saída 2</ins>: 
 ::::::: Arquivo contendo os dados relevantes de produtividade de cada ano simulado, cada linha representa uma safra simulada.
 <p />
@@ -70,11 +71,15 @@ OPTIONS
 :::::: A ''I/O-class'' <ins>CMUFSM</ins> é uma classe definida para ser um padrão de longo termo, esta classe é usada para manter uma interface estável com a interface gráfica dos modelos.
 <p />
 :::::: <ins>Arquivo de entrada</ins>:
-::::::: Arquivo de dados meteorológico, cada linha representa um dia do ano e cada dia do ano possui variáveis separadas por espaços em branco. É obrigatório que a primeira linha seja um cabeçalho, não deve haver espaços no início e fim de linha nem linhas em branco. O caminho deste arquivo é: <ins>./files/meteorologicFile.txt</ins>, as variáveis e sua ardem são: <ins>year yearDay tempMin(°C) tempMax(°C) radSol(MJ m<sup>-2</sup>dia<sup>-1</sup>)</ins>.
+::::::: Arquivo de dados meteorológico, cada linha representa um dia do ano e cada dia do ano possui variáveis separadas por espaços em branco. É obrigatório que a primeira linha seja um cabeçalho, não deve haver espaços no início e fim de linha nem linhas em branco. 
+::::::: O caminho deste arquivo é: <ins>./files/meteorologicFile.txt</ins>, as variáveis e sua ardem são: <ins>year yearDay tempMin(°C) tempMax(°C) radSol(MJ m<sup>-2</sup>dia<sup>-1</sup>)</ins>.
 <p />
 
 ::::::<ins>Arquivo de saída 1</ins>:
-:::::::kkk
+::::::: Arquivo contendo os dados diários de simulação, cada linha representa um dia de simulação. Pode conter mais de uma safra. 
+:::::::O camonhp deste arquivo é <ins>./files/%firstYear%result.txt</ins>, as variáveis e a ordem são: <ins>DAY YEAR TMIN TMAX TMED SOLRAD DVS HS LAI GCROP WLVG WSTG WRTG DAS DAE</ins>
+:::::: <ins>Arquivo de saída 2</ins>: 
+::::::: Arquivo contendo os dados relevantes de produtividade de cada ano simulado, cada linha representa uma safra simulada.
 
 :::: -i e -o sobreescrevem caracteristicas da ''I/O-class'' vigente.
 
