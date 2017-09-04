@@ -58,12 +58,10 @@ O modelo SimulArroz pode ser executado via <code>command line</code> caso seja n
 :::: '''default''': 
 ::::: A <code>I/O-class</code> '''default''' é a classe padrão, caso nenhuma classe seja especificada e não seja mudado o arquivo principal de entrada ou o de saída, a entrada e saída serão definidos por esta classe. Esta classe não é um padrão de longo termo e pode variar com o tempo.
 <p />
-:::::: '''Arquivo de entrada''' -> Arquivo de dados meteorológico que cada linha representa um dia do ano e cada dia do ano possui variáveis divididas por espaço como separador. É obrigatório que a primeira linha seja um cabeçalho, este arquivo não deve ter espaços no início e fim de linha, nem linhas em branco, tanto temperatura máxima e mínima podem ser intercalados. Segue a organização do arquivo: 
-<p />
-:::::::: ano&nbsp;&nbsp;&nbsp;dia-do-ano&nbsp;&nbsp;&nbsp;temperatura-1(°C)&nbsp;&nbsp;&nbsp;temperatura-2(°C)&nbsp;&nbsp;&nbsp;radiação-solar(MJ m<sup>-2</sup> dia<sup>-1</sup>)
+:::::: '''Arquivo de entrada''' -> Arquivo de dados meteorológico que cada linha representa um dia do ano e cada dia do ano possui variáveis divididas por espaço como separador. É obrigatório que a primeira linha seja um cabeçalho, este arquivo não deve ter espaços no início e fim de linha, nem linhas em branco, tanto temperatura máxima e mínima podem ser intercalados. O caminho deste arquivo é: <code>./files/meteorologicFile.txt</code> . as variáveis e sua ardem são: <code>ano dia-do-ano temperatura-1</code>(°C)<code> temperatura-2</code>(°C) <code>radiação-solar</code>(MJ m<sup>-2</sup>dia<sup>-1</sup>) 
 
 :::::: '''Arquivo de saída 1''' ->
- DAY YEAR TMIN TMAX TMED SOLRAD DVS HS LAI GCROP WLVG WSTG WRTG DAS DAE
+:::::: DAY YEAR TMIN TMAX TMED SOLRAD DVS HS LAI GCROP WLVG WSTG WRTG DAS DAE
 :::::: '''Arquivo de saída 2''' ->
 <p />
 :::: '''CMUFSM''': 
