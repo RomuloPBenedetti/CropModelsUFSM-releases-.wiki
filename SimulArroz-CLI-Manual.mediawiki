@@ -6,10 +6,10 @@ SYNOPSIS
 
 OPTIONS
 :: -s --silent
-::::Roda o modelo em modo silencioso, as variáveis ainda serão pedidos em tempo de execução,porém nenhuma mensagem de texto advinda do ''standard output'' será apresentada no terminal. 
+::::Roda o modelo em modo silencioso, as variáveis ainda serão pedidos em tempo de execução, porém nenhuma mensagem de texto advinda do ''standard output'' será apresentada no terminal. 
 
 ::-p --parameterized &lt;start-type> &lt;gen-type> &lt;cultivar> &lt;day-of-year> &lt;first-year> &lt;last-year> &lt;density(pl/m²)> &lt;CO2(ppm)>
-::::O modelo não irá pedir variáveis em tempo de execução, todas as variáveis devem ser passadas via linha de comando.
+::::O modelo não pedirá variáveis em tempo de execução, todas as variáveis devem ser passadas via linha de comando.
 ::::::start-type :
 :::::::: 1 plantio<br />2 emergência
 ::::::gen-type : 
@@ -21,7 +21,7 @@ OPTIONS
 ::::::first-year
 :::::::: Ano da primeira simulação.
 ::::::last-year
-:::::::: Ano da ultima simulação.
+:::::::: Ano da última simulação.
 ::::::density(pl/m²)
 :::::::: Densidade de plantas (valor recomendado 200).
 ::::::CO2(ppm)
@@ -35,7 +35,7 @@ OPTIONS
 
 ::-IO --IO-class &lt;I/O-class>
 ::::Permite definir um ''I/O-class'' diferente do padrão. -i e -o sobreescrevem caracteristicas da ''I/O-class'' vigente.
-::::Um ''I/O-class'' é um padrões de entrada e saída. Cada ''I/O-classes'' define qual será o caminho e o padrão dos arquivos de entrada e saída. Cada classe irá definir ao menos um arquivo de entrada (dados meteorológicos) e um arquivo de saída. Os ''I/O-classes'' atualmente são:
+::::Um ''I/O-class'' é um padrão de entrada e saída. Cada ''I/O-classes'' define qual será o caminho e o padrão dos arquivos de entrada e saída. Cada classe definirá ao menos um arquivo de entrada (dados meteorológicos) e um arquivo de saída. Os ''I/O-classes'' atualmente são:
 <p />
 ::::: <ins>default</ins> : 
 :::::: A ''I/O-class'' <ins>default</ins> é a classe padrão, caso nenhuma classe seja especificada e não seja mudado o arquivo principal de entrada ou o de saída, a entrada e saída serão definidos por esta classe. Esta classe não é um padrão de longo termo e pode variar com o tempo.
