@@ -2,7 +2,7 @@ NAME
 :: SimulArroz-CLI - Interface de linha de comando do modelo Simularroz
 
 SYNOPSIS
-:: SimulArroz-CLI [-s|--silent] [-h|--help] [-i|--input-file&nbsp;&lt;path>] [-o|--output-file&nbsp;&lt;filename>] [-p|--parameterized&lt;start-type>&nbsp;&lt;gen-type>&nbsp;&lt;cultivar>&nbsp;&lt;day-of-year>&nbsp;&lt;first-year>&nbsp;&lt;last-year>&nbsp;&lt;density(pl/m²)>&nbsp;&lt;CO2(ppm)>] [-d|--debug-Level&nbsp;&lt;debug-level>] [-IO|--IO-class&nbsp;&lt;I/O-class>]
+:: SimulArroz-CLI [-s|--silent] [-h|--help] [-i|--input-file&nbsp;&lt;path>] [-o|--output-file&nbsp;&lt;filename>] [-p|--parameterized&lt;start-type>&nbsp;&lt;gen-type>&nbsp;&lt;cultivar>&nbsp;&lt;day-of-year>&nbsp;&lt;first-year>&nbsp;&lt;last-year>&nbsp;&lt;density(pl/m²)>&nbsp;&lt;CO2(ppm)>] [-IO|--IO-class&nbsp;&lt;I/O-class>]
 
 OPTIONS
 :: -s --silent
