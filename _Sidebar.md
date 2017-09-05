@@ -1,2 +1,2 @@
 * [[SimulArroz | SimulArroz]]
-  * [[Parâmetros | Simularroz#Parametros]]
+  * [[Linha de Comando | SimulArroz]]
